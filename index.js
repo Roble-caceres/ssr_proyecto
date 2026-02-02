@@ -56,4 +56,4 @@ servidor.get("/borrar", async (peticion, respuesta) => {// Ruta para borrar un d
 });
     
 
-servidor.listen(4000);// Iniciar el servidor en el puerto 4000
+servidor.listen(process.env.PORT || 4000);// Iniciar el servidor en el puerto 4000
